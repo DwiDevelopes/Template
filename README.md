@@ -23,7 +23,7 @@
 
 ---
 
-<img src = "dy.png">
+<img src = "https://github.com/extension-publisher-vsx-registry/daya-language-portable-server/raw/main/dya.png">
 
 > **Baru: Daya 3 untuk Windows, Linux, dan macOS** dengan sintaks ala Python, `daya build` lintas platform, dan installer. Lihat [docs/DAYA3.md](docs/DAYA3.md).
 
